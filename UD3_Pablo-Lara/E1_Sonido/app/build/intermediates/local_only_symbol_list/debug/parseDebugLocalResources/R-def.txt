@@ -1,0 +1,13 @@
+R_DEF: Internal format may change without notice
+local
+id btnMusicToggle
+id btnSfx1
+id btnSfx2
+id btnSfx3
+id seekRate
+id seekVolume
+id switchMute
+id tvInfo
+id tvRateLabel
+id tvVolumeLabel
+layout activity_main

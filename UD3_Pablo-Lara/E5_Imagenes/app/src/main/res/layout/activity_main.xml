@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:padding="16dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal">
+        <Button android:id="@+id/btnPickPhoto" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Seleccionar foto" />
+        <ImageView android:id="@+id/ivPhoto" android:layout_width="match_parent" android:layout_height="250dp" android:layout_marginTop="12dp" android:scaleType="fitCenter" android:contentDescription="Vista previa" />
+        <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/switchGrayscale" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Escala de grises" />
+        <TextView android:id="@+id/tvBrightness" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Brillo: 0" />
+        <SeekBar android:id="@+id/seekBrightness" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="200" android:progress="100" />
+        <TextView android:id="@+id/tvContrast" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Contraste: 1.0x" />
+        <SeekBar android:id="@+id/seekContrast" android:layout_width="match_parent" android:layout_height="wrap_content" android:max="150" android:progress="50" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="horizontal">
+            <Button android:id="@+id/btnRotate90" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Rotar 90°" />
+            <Button android:id="@+id/btnBenchmark" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="8dp" android:text="Comparar formatos" />
+        </LinearLayout>
+        <Button android:id="@+id/btnSaveGallery" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Guardar en galería (Pictures/UD3)" />
+        <TextView android:id="@+id/tvBenchmarkResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textIsSelectable="true" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,34 @@
+es.prometeo.pmdm.ud3.p1.app-recyclerview-1.1.0-0 C:\Android\Gradle\caches\9.6.0\transforms\08074254f434a920ef07a74d3dd3c073\transformed\recyclerview-1.1.0\res
+es.prometeo.pmdm.ud3.p1.app-cardview-1.0.0-1 C:\Android\Gradle\caches\9.6.0\transforms\099aad6bd8c89605ac4d3f46dcff2f5f\transformed\cardview-1.0.0\res
+es.prometeo.pmdm.ud3.p1.app-startup-runtime-1.1.1-2 C:\Android\Gradle\caches\9.6.0\transforms\1cd0b6e5d2a1787a3111165428921ec8\transformed\startup-runtime-1.1.1\res
+es.prometeo.pmdm.ud3.p1.app-fragment-1.5.4-3 C:\Android\Gradle\caches\9.6.0\transforms\20fead3905333fd9d53e73cf09c1142e\transformed\fragment-1.5.4\res
+es.prometeo.pmdm.ud3.p1.app-emoji2-1.3.0-4 C:\Android\Gradle\caches\9.6.0\transforms\28e1efe18b86aaa20a291d654c87d7b1\transformed\emoji2-1.3.0\res
+es.prometeo.pmdm.ud3.p1.app-coordinatorlayout-1.1.0-5 C:\Android\Gradle\caches\9.6.0\transforms\2afc73e773ed3a75f2adec5d69036416\transformed\coordinatorlayout-1.1.0\res
+es.prometeo.pmdm.ud3.p1.app-transition-1.5.0-6 C:\Android\Gradle\caches\9.6.0\transforms\3680d12c634897e7ff57694923793803\transformed\transition-1.5.0\res
+es.prometeo.pmdm.ud3.p1.app-lifecycle-runtime-2.6.2-7 C:\Android\Gradle\caches\9.6.0\transforms\498ce4560599ea4bb3bdd3e10f5ae1e7\transformed\lifecycle-runtime-2.6.2\res
+es.prometeo.pmdm.ud3.p1.app-drawerlayout-1.1.1-8 C:\Android\Gradle\caches\9.6.0\transforms\4b19acc69d831e9fa7bc47e6715b055f\transformed\drawerlayout-1.1.1\res
+es.prometeo.pmdm.ud3.p1.app-lifecycle-viewmodel-savedstate-2.6.2-9 C:\Android\Gradle\caches\9.6.0\transforms\4c9351a8fcd9d17264a19e785c33b738\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
+es.prometeo.pmdm.ud3.p1.app-lifecycle-process-2.6.2-10 C:\Android\Gradle\caches\9.6.0\transforms\540ecb8876eb99454d99f1aa4a7558a3\transformed\lifecycle-process-2.6.2\res
+es.prometeo.pmdm.ud3.p1.app-constraintlayout-2.0.1-11 C:\Android\Gradle\caches\9.6.0\transforms\590382cbb158fe512e82c8ad94dd941f\transformed\constraintlayout-2.0.1\res
+es.prometeo.pmdm.ud3.p1.app-core-runtime-2.2.0-12 C:\Android\Gradle\caches\9.6.0\transforms\621f3d7358864feb163e99678a2786e1\transformed\core-runtime-2.2.0\res
+es.prometeo.pmdm.ud3.p1.app-annotation-experimental-1.4.0-13 C:\Android\Gradle\caches\9.6.0\transforms\6d40e15310049b78fb2719db4efe6fde\transformed\annotation-experimental-1.4.0\res
+es.prometeo.pmdm.ud3.p1.app-savedstate-1.2.1-14 C:\Android\Gradle\caches\9.6.0\transforms\72c90cbe10f5038c863db3841728c26e\transformed\savedstate-1.2.1\res
+es.prometeo.pmdm.ud3.p1.app-core-ktx-1.13.0-15 C:\Android\Gradle\caches\9.6.0\transforms\73e79f1a1564d3f87947cddfc6794ca6\transformed\core-ktx-1.13.0\res
+es.prometeo.pmdm.ud3.p1.app-viewpager2-1.0.0-16 C:\Android\Gradle\caches\9.6.0\transforms\7b130db6b35c1e0cb21acf8b66255e22\transformed\viewpager2-1.0.0\res
+es.prometeo.pmdm.ud3.p1.app-lifecycle-livedata-2.6.2-17 C:\Android\Gradle\caches\9.6.0\transforms\9a5f671c15fdf835d800d64c71029f69\transformed\lifecycle-livedata-2.6.2\res
+es.prometeo.pmdm.ud3.p1.app-appcompat-resources-1.7.0-18 C:\Android\Gradle\caches\9.6.0\transforms\b0a57dfd3b55c7ecb28a0d36d6b89dc8\transformed\appcompat-resources-1.7.0\res
+es.prometeo.pmdm.ud3.p1.app-emoji2-views-helper-1.3.0-19 C:\Android\Gradle\caches\9.6.0\transforms\b5bb647fa1091feb67880a7262669b3e\transformed\emoji2-views-helper-1.3.0\res
+es.prometeo.pmdm.ud3.p1.app-core-1.13.0-20 C:\Android\Gradle\caches\9.6.0\transforms\bb880efd09ab383318c8f558e3f8051f\transformed\core-1.13.0\res
+es.prometeo.pmdm.ud3.p1.app-profileinstaller-1.3.1-21 C:\Android\Gradle\caches\9.6.0\transforms\c565379eb8a0e4a23b09aea33137672b\transformed\profileinstaller-1.3.1\res
+es.prometeo.pmdm.ud3.p1.app-activity-1.9.3-22 C:\Android\Gradle\caches\9.6.0\transforms\c7263f7952597e3f4fd7123710e82dea\transformed\activity-1.9.3\res
+es.prometeo.pmdm.ud3.p1.app-material-1.12.0-23 C:\Android\Gradle\caches\9.6.0\transforms\d189715e356df25dd5ea121c6c09c056\transformed\material-1.12.0\res
+es.prometeo.pmdm.ud3.p1.app-lifecycle-livedata-core-2.6.2-24 C:\Android\Gradle\caches\9.6.0\transforms\f79e342a6252f1a69479ef83fd62fc13\transformed\lifecycle-livedata-core-2.6.2\res
+es.prometeo.pmdm.ud3.p1.app-lifecycle-viewmodel-2.6.2-25 C:\Android\Gradle\caches\9.6.0\transforms\f9b77f80f7a2516cba1c1fc56e9e0768\transformed\lifecycle-viewmodel-2.6.2\res
+es.prometeo.pmdm.ud3.p1.app-appcompat-1.7.0-26 C:\Android\Gradle\caches\9.6.0\transforms\fdf041d3986513d9f1723cc50451c7f4\transformed\appcompat-1.7.0\res
+es.prometeo.pmdm.ud3.p1.app-pngs-27 D:\DAM 2\Programación multimedia y dispositivos\Segunda evaluacion\UD3\E1\app\build\generated\res\pngs\debug
+es.prometeo.pmdm.ud3.p1.app-resValues-28 D:\DAM 2\Programación multimedia y dispositivos\Segunda evaluacion\UD3\E1\app\build\generated\res\resValues\debug
+es.prometeo.pmdm.ud3.p1.app-packageDebugResources-29 D:\DAM 2\Programación multimedia y dispositivos\Segunda evaluacion\UD3\E1\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+es.prometeo.pmdm.ud3.p1.app-packageDebugResources-30 D:\DAM 2\Programación multimedia y dispositivos\Segunda evaluacion\UD3\E1\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+es.prometeo.pmdm.ud3.p1.app-debug-31 D:\DAM 2\Programación multimedia y dispositivos\Segunda evaluacion\UD3\E1\app\build\intermediates\merged_res\debug\mergeDebugResources
+es.prometeo.pmdm.ud3.p1.app-debug-32 D:\DAM 2\Programación multimedia y dispositivos\Segunda evaluacion\UD3\E1\app\src\debug\res
+es.prometeo.pmdm.ud3.p1.app-main-33 D:\DAM 2\Programación multimedia y dispositivos\Segunda evaluacion\UD3\E1\app\src\main\res
